@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3886-sum-of-sortable-integers) |
@@ -597,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3483-unique-3-digit-even-numbers](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3483-unique-3-digit-even-numbers) |
 | [3546-equal-sum-grid-partition-i](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3546-equal-sum-grid-partition-i) |
 | [3548-equal-sum-grid-partition-ii](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3548-equal-sum-grid-partition-ii) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/bharathalways/leetcode-DSA-practice/tree/master/3886-sum-of-sortable-integers) |
 ## Queue
 |  |
